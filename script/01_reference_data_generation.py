@@ -5,8 +5,22 @@ from pathlib import Path
 
 rng = np.random.default_rng(42)
 
-output_dir = Path("C:\\Users\\Utkarsh\\Desktop\\Data Projects\\ai_fintech\\data\\generation_reference_data")
+#output_dir = Path("C:\\Users\\Utkarsh\\Desktop\\Data Projects\\ai_fintech\\data\\generation_reference_data")
+#output_dir.mkdir(parents=True, exist_ok=True)
+
+project_dir = Path(__file__).resolve().parent.parent
+
+output_dir = (
+    project_dir
+    / "data"
+    / "generation_reference_data"
+)
+
 output_dir.mkdir(parents=True, exist_ok=True)
+
+print("Project directory:", project_dir)
+print("Output directory:", output_dir)
+print("Output directory exists:", output_dir.exists())
 
 # Generate Customers data
 n_customers = 3000
@@ -59,7 +73,8 @@ merchants = pd.DataFrame({
 
 # Save the cleaned generated data
 
-customers.to_csv(output_dir / "customers.csv", index=False)
+customers.to_csv(output_dir / "customers.csv", index=False,
+                 date_format="%Y-%m-%d")
 merchants.to_csv(output_dir / "merchants.csv", index=False)
 
 
