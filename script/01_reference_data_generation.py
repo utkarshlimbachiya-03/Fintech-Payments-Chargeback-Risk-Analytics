@@ -30,7 +30,8 @@ customers = pd.DataFrame({
         f"CUST{i:05d}" for i in range(1, n_customers + 1)
     ],
     'customer_segment': rng.choice(
-        ['Standard', 'Premium', 'Business'], size=n_customers
+        ['Standard', 'Premium', 'Business'], size=n_customers,
+           p=[0.60,0.30,0.10]
     ),
     'signup_date' : pd.to_datetime(
         rng.choice(
@@ -59,10 +60,7 @@ merchants = pd.DataFrame({
     'merchant_category': rng.choice(
         ['Fashion', 'Travel', 'Grocery', 'Electronics', 'Digital Services'], size=n_merchants
     ),
-    'country': rng.choice(
-        ["GB"],
-        size=n_merchants
-    ),
+    'country': "GB",
     'risk_segment': rng.choice(
         ["Low", "Medium", "High"],
         size=n_merchants,
