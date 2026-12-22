@@ -1,251 +1,251 @@
 merchant_id,merchant_category,country,risk_segment
-MERCH0001,Grocery,GB,Medium
-MERCH0002,Fashion,GB,Medium
-MERCH0003,Electronics,GB,Low
-MERCH0004,Grocery,GB,Low
-MERCH0005,Electronics,GB,Low
-MERCH0006,Electronics,GB,Low
-MERCH0007,Electronics,GB,Low
-MERCH0008,Grocery,GB,Low
-MERCH0009,Fashion,GB,Low
-MERCH0010,Fashion,GB,Medium
-MERCH0011,Grocery,GB,Low
-MERCH0012,Travel,GB,Low
-MERCH0013,Electronics,GB,Medium
-MERCH0014,Grocery,GB,Low
+MERCH0001,Grocery,GB,Low
+MERCH0002,Grocery,GB,Low
+MERCH0003,Fashion,GB,Low
+MERCH0004,Fashion,GB,Low
+MERCH0005,Grocery,GB,Low
+MERCH0006,Grocery,GB,Low
+MERCH0007,Grocery,GB,Medium
+MERCH0008,Fashion,GB,Medium
+MERCH0009,Grocery,GB,Low
+MERCH0010,Fashion,GB,Low
+MERCH0011,Fashion,GB,Low
+MERCH0012,Grocery,GB,High
+MERCH0013,Electronics,GB,Low
+MERCH0014,Electronics,GB,Low
 MERCH0015,Digital Services,GB,Low
-MERCH0016,Fashion,GB,Low
+MERCH0016,Digital Services,GB,Low
 MERCH0017,Travel,GB,Low
 MERCH0018,Electronics,GB,Low
-MERCH0019,Fashion,GB,Low
-MERCH0020,Travel,GB,Low
-MERCH0021,Electronics,GB,High
-MERCH0022,Grocery,GB,High
-MERCH0023,Electronics,GB,Low
-MERCH0024,Grocery,GB,Low
-MERCH0025,Digital Services,GB,Low
-MERCH0026,Digital Services,GB,Medium
-MERCH0027,Digital Services,GB,Medium
-MERCH0028,Fashion,GB,Low
+MERCH0019,Fashion,GB,Medium
+MERCH0020,Digital Services,GB,Medium
+MERCH0021,Travel,GB,Medium
+MERCH0022,Electronics,GB,Medium
+MERCH0023,Digital Services,GB,Low
+MERCH0024,Electronics,GB,High
+MERCH0025,Digital Services,GB,Medium
+MERCH0026,Fashion,GB,Medium
+MERCH0027,Fashion,GB,Medium
+MERCH0028,Electronics,GB,Low
 MERCH0029,Grocery,GB,Low
 MERCH0030,Fashion,GB,Low
-MERCH0031,Travel,GB,Medium
-MERCH0032,Travel,GB,Medium
-MERCH0033,Electronics,GB,Low
-MERCH0034,Grocery,GB,Low
-MERCH0035,Digital Services,GB,Low
-MERCH0036,Travel,GB,Medium
-MERCH0037,Electronics,GB,High
+MERCH0031,Electronics,GB,Low
+MERCH0032,Fashion,GB,Low
+MERCH0033,Digital Services,GB,Low
+MERCH0034,Fashion,GB,Low
+MERCH0035,Grocery,GB,High
+MERCH0036,Digital Services,GB,Medium
+MERCH0037,Grocery,GB,Low
 MERCH0038,Electronics,GB,Low
-MERCH0039,Digital Services,GB,Low
-MERCH0040,Travel,GB,Low
-MERCH0041,Electronics,GB,Low
-MERCH0042,Fashion,GB,Medium
+MERCH0039,Electronics,GB,Low
+MERCH0040,Digital Services,GB,Medium
+MERCH0041,Grocery,GB,Medium
+MERCH0042,Digital Services,GB,Medium
 MERCH0043,Grocery,GB,Low
-MERCH0044,Grocery,GB,Medium
-MERCH0045,Digital Services,GB,Low
-MERCH0046,Electronics,GB,Low
-MERCH0047,Digital Services,GB,Low
+MERCH0044,Digital Services,GB,Low
+MERCH0045,Electronics,GB,Medium
+MERCH0046,Fashion,GB,High
+MERCH0047,Electronics,GB,Low
 MERCH0048,Digital Services,GB,Low
-MERCH0049,Grocery,GB,Low
-MERCH0050,Electronics,GB,Medium
-MERCH0051,Fashion,GB,Low
-MERCH0052,Grocery,GB,Low
-MERCH0053,Fashion,GB,Low
-MERCH0054,Electronics,GB,Low
-MERCH0055,Digital Services,GB,Medium
-MERCH0056,Electronics,GB,High
-MERCH0057,Digital Services,GB,Low
-MERCH0058,Travel,GB,Medium
-MERCH0059,Digital Services,GB,Medium
-MERCH0060,Grocery,GB,High
-MERCH0061,Electronics,GB,Low
-MERCH0062,Electronics,GB,Low
-MERCH0063,Electronics,GB,Low
-MERCH0064,Travel,GB,Medium
-MERCH0065,Electronics,GB,Medium
-MERCH0066,Electronics,GB,Low
-MERCH0067,Digital Services,GB,Low
-MERCH0068,Grocery,GB,Medium
-MERCH0069,Grocery,GB,Medium
-MERCH0070,Grocery,GB,Low
-MERCH0071,Fashion,GB,Medium
-MERCH0072,Fashion,GB,Low
-MERCH0073,Fashion,GB,Low
-MERCH0074,Electronics,GB,Low
-MERCH0075,Grocery,GB,Medium
-MERCH0076,Digital Services,GB,High
+MERCH0049,Fashion,GB,Low
+MERCH0050,Digital Services,GB,Low
+MERCH0051,Fashion,GB,High
+MERCH0052,Digital Services,GB,Medium
+MERCH0053,Electronics,GB,Low
+MERCH0054,Fashion,GB,Low
+MERCH0055,Electronics,GB,Low
+MERCH0056,Fashion,GB,Low
+MERCH0057,Grocery,GB,Low
+MERCH0058,Digital Services,GB,Medium
+MERCH0059,Travel,GB,Medium
+MERCH0060,Fashion,GB,Low
+MERCH0061,Grocery,GB,Medium
+MERCH0062,Travel,GB,Medium
+MERCH0063,Fashion,GB,Low
+MERCH0064,Grocery,GB,Medium
+MERCH0065,Travel,GB,Medium
+MERCH0066,Fashion,GB,Medium
+MERCH0067,Travel,GB,Low
+MERCH0068,Fashion,GB,Low
+MERCH0069,Digital Services,GB,Low
+MERCH0070,Digital Services,GB,Low
+MERCH0071,Travel,GB,Low
+MERCH0072,Digital Services,GB,Medium
+MERCH0073,Grocery,GB,Low
+MERCH0074,Digital Services,GB,Low
+MERCH0075,Fashion,GB,High
+MERCH0076,Travel,GB,Low
 MERCH0077,Electronics,GB,Low
-MERCH0078,Fashion,GB,Low
-MERCH0079,Fashion,GB,Low
-MERCH0080,Travel,GB,Low
-MERCH0081,Digital Services,GB,Low
-MERCH0082,Fashion,GB,Low
-MERCH0083,Fashion,GB,Low
+MERCH0078,Travel,GB,Low
+MERCH0079,Digital Services,GB,Low
+MERCH0080,Grocery,GB,Low
+MERCH0081,Grocery,GB,Medium
+MERCH0082,Grocery,GB,Low
+MERCH0083,Electronics,GB,Low
 MERCH0084,Fashion,GB,Low
-MERCH0085,Grocery,GB,Low
-MERCH0086,Digital Services,GB,Medium
-MERCH0087,Electronics,GB,Low
-MERCH0088,Grocery,GB,Medium
-MERCH0089,Fashion,GB,High
-MERCH0090,Travel,GB,Low
+MERCH0085,Electronics,GB,Medium
+MERCH0086,Electronics,GB,Low
+MERCH0087,Digital Services,GB,Medium
+MERCH0088,Digital Services,GB,Low
+MERCH0089,Electronics,GB,Low
+MERCH0090,Grocery,GB,Low
 MERCH0091,Grocery,GB,Low
 MERCH0092,Travel,GB,Low
-MERCH0093,Electronics,GB,Low
-MERCH0094,Digital Services,GB,Low
-MERCH0095,Travel,GB,Low
-MERCH0096,Travel,GB,Low
-MERCH0097,Fashion,GB,Low
-MERCH0098,Electronics,GB,Low
-MERCH0099,Grocery,GB,Medium
-MERCH0100,Travel,GB,Low
-MERCH0101,Travel,GB,Low
-MERCH0102,Fashion,GB,Medium
-MERCH0103,Grocery,GB,Low
-MERCH0104,Electronics,GB,Medium
-MERCH0105,Travel,GB,Low
-MERCH0106,Fashion,GB,Low
-MERCH0107,Grocery,GB,High
-MERCH0108,Electronics,GB,Low
+MERCH0093,Digital Services,GB,Medium
+MERCH0094,Travel,GB,Low
+MERCH0095,Grocery,GB,Low
+MERCH0096,Fashion,GB,Low
+MERCH0097,Travel,GB,Low
+MERCH0098,Travel,GB,Low
+MERCH0099,Grocery,GB,Low
+MERCH0100,Grocery,GB,Low
+MERCH0101,Electronics,GB,Low
+MERCH0102,Grocery,GB,Low
+MERCH0103,Fashion,GB,Low
+MERCH0104,Grocery,GB,Low
+MERCH0105,Fashion,GB,Low
+MERCH0106,Digital Services,GB,High
+MERCH0107,Electronics,GB,Low
+MERCH0108,Travel,GB,Medium
 MERCH0109,Travel,GB,Low
-MERCH0110,Travel,GB,High
-MERCH0111,Fashion,GB,Medium
-MERCH0112,Electronics,GB,Medium
-MERCH0113,Digital Services,GB,Low
-MERCH0114,Electronics,GB,Low
-MERCH0115,Grocery,GB,Medium
-MERCH0116,Electronics,GB,Low
+MERCH0110,Fashion,GB,Low
+MERCH0111,Travel,GB,Low
+MERCH0112,Fashion,GB,Low
+MERCH0113,Digital Services,GB,Medium
+MERCH0114,Fashion,GB,Medium
+MERCH0115,Electronics,GB,Low
+MERCH0116,Grocery,GB,Medium
 MERCH0117,Travel,GB,Low
-MERCH0118,Fashion,GB,Medium
-MERCH0119,Travel,GB,Low
-MERCH0120,Electronics,GB,Low
+MERCH0118,Digital Services,GB,Low
+MERCH0119,Fashion,GB,Medium
+MERCH0120,Digital Services,GB,Low
 MERCH0121,Electronics,GB,Low
-MERCH0122,Digital Services,GB,Low
-MERCH0123,Digital Services,GB,Medium
-MERCH0124,Travel,GB,Medium
-MERCH0125,Fashion,GB,Low
-MERCH0126,Travel,GB,Low
+MERCH0122,Electronics,GB,High
+MERCH0123,Digital Services,GB,High
+MERCH0124,Grocery,GB,Medium
+MERCH0125,Travel,GB,Low
+MERCH0126,Fashion,GB,Medium
 MERCH0127,Digital Services,GB,Low
-MERCH0128,Digital Services,GB,Low
-MERCH0129,Fashion,GB,Low
-MERCH0130,Fashion,GB,High
-MERCH0131,Grocery,GB,Low
-MERCH0132,Electronics,GB,Low
-MERCH0133,Digital Services,GB,High
-MERCH0134,Electronics,GB,Low
-MERCH0135,Travel,GB,High
-MERCH0136,Fashion,GB,Low
-MERCH0137,Electronics,GB,Low
-MERCH0138,Grocery,GB,High
-MERCH0139,Digital Services,GB,Low
-MERCH0140,Grocery,GB,Low
-MERCH0141,Grocery,GB,Low
-MERCH0142,Travel,GB,Medium
-MERCH0143,Fashion,GB,Low
-MERCH0144,Digital Services,GB,Low
-MERCH0145,Digital Services,GB,Medium
-MERCH0146,Fashion,GB,Medium
-MERCH0147,Electronics,GB,Low
-MERCH0148,Travel,GB,Low
-MERCH0149,Grocery,GB,Low
+MERCH0128,Grocery,GB,Low
+MERCH0129,Digital Services,GB,Low
+MERCH0130,Travel,GB,High
+MERCH0131,Digital Services,GB,High
+MERCH0132,Digital Services,GB,Medium
+MERCH0133,Travel,GB,Low
+MERCH0134,Grocery,GB,Low
+MERCH0135,Electronics,GB,Low
+MERCH0136,Travel,GB,Medium
+MERCH0137,Fashion,GB,Low
+MERCH0138,Travel,GB,Low
+MERCH0139,Grocery,GB,Medium
+MERCH0140,Fashion,GB,Low
+MERCH0141,Travel,GB,Medium
+MERCH0142,Digital Services,GB,Low
+MERCH0143,Fashion,GB,Medium
+MERCH0144,Fashion,GB,Low
+MERCH0145,Grocery,GB,Low
+MERCH0146,Fashion,GB,Low
+MERCH0147,Fashion,GB,Low
+MERCH0148,Fashion,GB,Low
+MERCH0149,Fashion,GB,Low
 MERCH0150,Digital Services,GB,Low
-MERCH0151,Digital Services,GB,Low
-MERCH0152,Fashion,GB,Low
-MERCH0153,Travel,GB,Low
-MERCH0154,Digital Services,GB,Low
-MERCH0155,Digital Services,GB,Medium
-MERCH0156,Fashion,GB,Low
-MERCH0157,Digital Services,GB,High
-MERCH0158,Grocery,GB,High
-MERCH0159,Grocery,GB,Low
-MERCH0160,Fashion,GB,High
-MERCH0161,Electronics,GB,Medium
-MERCH0162,Electronics,GB,Low
-MERCH0163,Electronics,GB,Medium
-MERCH0164,Electronics,GB,Low
-MERCH0165,Digital Services,GB,Medium
-MERCH0166,Digital Services,GB,Low
-MERCH0167,Electronics,GB,Low
-MERCH0168,Digital Services,GB,Low
-MERCH0169,Electronics,GB,High
-MERCH0170,Electronics,GB,Low
-MERCH0171,Grocery,GB,Low
-MERCH0172,Electronics,GB,Low
-MERCH0173,Fashion,GB,Low
-MERCH0174,Grocery,GB,Medium
-MERCH0175,Grocery,GB,Medium
-MERCH0176,Digital Services,GB,Low
-MERCH0177,Fashion,GB,Low
-MERCH0178,Electronics,GB,Low
+MERCH0151,Fashion,GB,Medium
+MERCH0152,Grocery,GB,Low
+MERCH0153,Electronics,GB,Medium
+MERCH0154,Electronics,GB,Medium
+MERCH0155,Electronics,GB,Low
+MERCH0156,Travel,GB,Medium
+MERCH0157,Digital Services,GB,Low
+MERCH0158,Fashion,GB,Low
+MERCH0159,Fashion,GB,Low
+MERCH0160,Digital Services,GB,Medium
+MERCH0161,Fashion,GB,Low
+MERCH0162,Fashion,GB,Low
+MERCH0163,Fashion,GB,High
+MERCH0164,Fashion,GB,Low
+MERCH0165,Fashion,GB,Medium
+MERCH0166,Grocery,GB,Medium
+MERCH0167,Electronics,GB,High
+MERCH0168,Fashion,GB,High
+MERCH0169,Digital Services,GB,High
+MERCH0170,Fashion,GB,Low
+MERCH0171,Electronics,GB,Medium
+MERCH0172,Digital Services,GB,Medium
+MERCH0173,Grocery,GB,Medium
+MERCH0174,Grocery,GB,Low
+MERCH0175,Fashion,GB,High
+MERCH0176,Travel,GB,Low
+MERCH0177,Digital Services,GB,Low
+MERCH0178,Travel,GB,Low
 MERCH0179,Fashion,GB,Low
-MERCH0180,Digital Services,GB,Medium
-MERCH0181,Digital Services,GB,Medium
-MERCH0182,Travel,GB,Low
-MERCH0183,Digital Services,GB,Low
-MERCH0184,Grocery,GB,Low
-MERCH0185,Digital Services,GB,Low
+MERCH0180,Electronics,GB,Medium
+MERCH0181,Electronics,GB,Low
+MERCH0182,Fashion,GB,Medium
+MERCH0183,Fashion,GB,Medium
+MERCH0184,Fashion,GB,Low
+MERCH0185,Fashion,GB,Medium
 MERCH0186,Electronics,GB,Low
 MERCH0187,Fashion,GB,Medium
-MERCH0188,Travel,GB,Low
-MERCH0189,Grocery,GB,High
-MERCH0190,Travel,GB,Low
-MERCH0191,Fashion,GB,Low
-MERCH0192,Digital Services,GB,Low
-MERCH0193,Digital Services,GB,Low
-MERCH0194,Grocery,GB,Low
-MERCH0195,Travel,GB,Low
-MERCH0196,Fashion,GB,Medium
-MERCH0197,Digital Services,GB,Low
-MERCH0198,Travel,GB,Medium
-MERCH0199,Fashion,GB,Medium
-MERCH0200,Travel,GB,Low
+MERCH0188,Electronics,GB,High
+MERCH0189,Fashion,GB,Low
+MERCH0190,Digital Services,GB,Medium
+MERCH0191,Electronics,GB,Low
+MERCH0192,Travel,GB,Low
+MERCH0193,Grocery,GB,Medium
+MERCH0194,Fashion,GB,Low
+MERCH0195,Fashion,GB,Medium
+MERCH0196,Grocery,GB,Low
+MERCH0197,Fashion,GB,Low
+MERCH0198,Electronics,GB,Medium
+MERCH0199,Travel,GB,Low
+MERCH0200,Fashion,GB,Low
 MERCH0201,Grocery,GB,Low
-MERCH0202,Electronics,GB,Low
-MERCH0203,Travel,GB,Low
-MERCH0204,Digital Services,GB,Medium
-MERCH0205,Electronics,GB,High
+MERCH0202,Grocery,GB,Medium
+MERCH0203,Electronics,GB,Low
+MERCH0204,Fashion,GB,Low
+MERCH0205,Grocery,GB,Low
 MERCH0206,Digital Services,GB,Low
-MERCH0207,Travel,GB,Low
-MERCH0208,Electronics,GB,Medium
-MERCH0209,Travel,GB,Medium
-MERCH0210,Electronics,GB,Low
-MERCH0211,Electronics,GB,Medium
-MERCH0212,Travel,GB,Low
-MERCH0213,Digital Services,GB,Low
+MERCH0207,Travel,GB,High
+MERCH0208,Digital Services,GB,Low
+MERCH0209,Electronics,GB,Low
+MERCH0210,Grocery,GB,Medium
+MERCH0211,Digital Services,GB,Low
+MERCH0212,Digital Services,GB,Low
+MERCH0213,Travel,GB,Low
 MERCH0214,Digital Services,GB,Low
-MERCH0215,Digital Services,GB,Low
-MERCH0216,Travel,GB,Medium
-MERCH0217,Electronics,GB,Low
-MERCH0218,Fashion,GB,Low
-MERCH0219,Fashion,GB,Low
-MERCH0220,Digital Services,GB,Low
-MERCH0221,Fashion,GB,Low
-MERCH0222,Digital Services,GB,Low
+MERCH0215,Fashion,GB,Medium
+MERCH0216,Fashion,GB,Medium
+MERCH0217,Fashion,GB,High
+MERCH0218,Travel,GB,Medium
+MERCH0219,Digital Services,GB,Low
+MERCH0220,Electronics,GB,Low
+MERCH0221,Electronics,GB,Medium
+MERCH0222,Fashion,GB,High
 MERCH0223,Grocery,GB,Medium
 MERCH0224,Travel,GB,Low
-MERCH0225,Fashion,GB,Medium
-MERCH0226,Electronics,GB,Low
-MERCH0227,Electronics,GB,Medium
-MERCH0228,Grocery,GB,Medium
-MERCH0229,Digital Services,GB,Low
-MERCH0230,Travel,GB,Low
-MERCH0231,Grocery,GB,High
-MERCH0232,Travel,GB,Low
-MERCH0233,Grocery,GB,Medium
-MERCH0234,Fashion,GB,Low
-MERCH0235,Grocery,GB,Low
-MERCH0236,Grocery,GB,Low
+MERCH0225,Grocery,GB,Medium
+MERCH0226,Travel,GB,Medium
+MERCH0227,Travel,GB,High
+MERCH0228,Digital Services,GB,Medium
+MERCH0229,Grocery,GB,Low
+MERCH0230,Grocery,GB,Low
+MERCH0231,Fashion,GB,Low
+MERCH0232,Electronics,GB,Low
+MERCH0233,Grocery,GB,High
+MERCH0234,Travel,GB,Low
+MERCH0235,Electronics,GB,Low
+MERCH0236,Fashion,GB,Low
 MERCH0237,Grocery,GB,Medium
-MERCH0238,Grocery,GB,Low
-MERCH0239,Electronics,GB,Medium
-MERCH0240,Grocery,GB,Medium
+MERCH0238,Digital Services,GB,Low
+MERCH0239,Grocery,GB,Low
+MERCH0240,Fashion,GB,Medium
 MERCH0241,Travel,GB,Low
-MERCH0242,Travel,GB,Low
-MERCH0243,Electronics,GB,Low
-MERCH0244,Digital Services,GB,Low
-MERCH0245,Electronics,GB,Medium
-MERCH0246,Electronics,GB,Low
-MERCH0247,Digital Services,GB,Low
-MERCH0248,Digital Services,GB,Medium
-MERCH0249,Grocery,GB,Low
+MERCH0242,Fashion,GB,Low
+MERCH0243,Grocery,GB,Low
+MERCH0244,Travel,GB,Low
+MERCH0245,Fashion,GB,Medium
+MERCH0246,Electronics,GB,Medium
+MERCH0247,Fashion,GB,Low
+MERCH0248,Travel,GB,High
+MERCH0249,Digital Services,GB,Medium
 MERCH0250,Fashion,GB,Low
