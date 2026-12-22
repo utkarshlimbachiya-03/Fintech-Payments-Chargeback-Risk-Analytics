@@ -32,12 +32,40 @@ transaction_ids = [f"TXN{i:08d}"
                    for i in range(1, n_transactions + 1)]
 
 # 3. Select existing customer and merchant ids
+# Customer transaction-frequency weights
 
-customer_indices = rng.integers(
-    0, len(customers), size=n_transactions
+segment_weights = {
+    "Standard": 1.0,
+    "Premium": 1.5,
+    "Business": 2.0
+}
+
+# Assign a weight to each customer based on their segment
+
+customer_weights = customers["customer_segment"].map(
+    segment_weights
 )
 
-selected_customer = customers.iloc[customer_indices].reset_index(drop=True)
+# Convert weights into probabilities
+
+customer_probabilities = (
+    customer_weights / customer_weights.sum()
+)
+
+# Randomly select customers for transactions
+
+customer_indices = rng.choice(
+    len(customers),
+    size=n_transactions,
+    replace=True,
+    p=customer_probabilities
+)
+
+selected_customer = customers.iloc[
+    customer_indices
+].reset_index(drop=True)
+
+
 
 # Merchants
 
@@ -221,6 +249,36 @@ transactions.to_csv(
     date_format="%Y-%m-%d %H:%M:%S"
 )
 
+# Data Validation
+
+# Count transactions by customer segment
+
+customer_activity = (
+    transactions["customer_id"]
+    .value_counts()
+    .rename("transaction_count")
+    .rename_axis("customer_id")
+    .reset_index()
+)
+
+customer_summary = customers.merge(
+    customer_activity,
+    on="customer_id",
+    how="left",
+    validate="one_to_one"
+)
+
+customer_summary["transaction_count"] = (
+    customer_summary["transaction_count"].fillna(0)
+)
+
+print("\nAverage transactions per customer:")
+
+print(
+    customer_summary.groupby("customer_segment")[
+        "transaction_count"
+    ].mean().round(2)
+)
 
 # 14. Results
 
