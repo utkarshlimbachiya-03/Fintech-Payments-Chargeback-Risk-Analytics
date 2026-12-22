@@ -69,7 +69,7 @@ eligible_transactions = transactions[
     (transactions["transaction_status"] == "Completed")
     & (
         transactions["transaction_timestamp"]
-        < now - pd.Timedelta(days=1)
+        <= now - pd.Timedelta(days=90)
     )
 ].copy()
 
