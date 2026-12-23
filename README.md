@@ -1,5 +1,4 @@
 # Fintech-Payments-Chargeback-Risk-Analytics
-# FinTech Transaction Monitoring & Chargeback Risk Analytics
 
 ## Project overview
 
